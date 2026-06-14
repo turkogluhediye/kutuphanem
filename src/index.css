@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body, html, #root {
+    background-color: var(--brand-surface);
+    color: var(--brand-text);
+    min-height: 100vh;
+  }
+
+  input, select, textarea {
+    background-color: transparent;
+  }
+}
+
+@layer utilities {
+  .font-cursive {
+    font-family: "Dancing Script", cursive;
+  }
+  @keyframes scan {
+    0% {
+      top: 0;
+    }
+    100% {
+      top: 100%;
+    }
+  }
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-green: var(--brand-green);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-text: var(--brand-text);
+  --color-brand-border: var(--brand-border);
+}
+
+:root {
+  --brand-green: #2D5A27;
+  --brand-blue: #5DADE2;
+  --brand-surface: #DCD0CC;
+  --brand-text: #1C2833;
+  --brand-border: #C4B6B1;
+}
+
+:root.theme-coffee {
+  --brand-green: #6D4C41;
+  --brand-blue: #A1887F;
+  --brand-surface: #D3C2B4;
+  --brand-text: #3E2723;
+  --brand-border: #BAA18D;
+}

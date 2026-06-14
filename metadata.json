@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Library",
+  "description": "Kütüphane yönetim sistemi. React, Tailwind ve Node.js kullanır.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
